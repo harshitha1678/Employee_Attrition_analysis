@@ -1,0 +1,17 @@
+job_satisfaction_label,work_life_balance_label,headcount,leavers,attrition_rate_pct
+1 - Low,1 - Bad,17,8,47.06
+3 - High,1 - Bad,21,8,38.1
+2 - Medium,4 - Best,29,8,27.59
+2 - Medium,1 - Bad,18,4,22.22
+1 - Low,3 - Better,182,39,21.43
+1 - Low,2 - Good,61,13,21.31
+4 - Very High,1 - Bad,24,5,20.83
+1 - Low,4 - Best,29,6,20.69
+4 - Very High,4 - Best,48,9,18.75
+3 - High,2 - Good,101,18,17.82
+3 - High,3 - Better,273,43,15.75
+4 - Very High,2 - Good,124,19,15.32
+2 - Medium,3 - Better,175,26,14.86
+2 - Medium,2 - Good,58,8,13.79
+3 - High,4 - Best,47,4,8.51
+4 - Very High,3 - Better,263,19,7.22

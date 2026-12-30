@@ -1,0 +1,12 @@
+risk_rank,department,job_role,headcount,leavers,attrition_rate_pct,share_of_all_leavers_pct,avg_monthly_income,replacement_cost_usd
+1,Sales,Sales Representative,83,33,39.76,13.92,2626.0,1404648.0
+2,Research & Development,Laboratory Technician,259,62,23.94,26.16,3237.0,3257892.0
+3,Human Resources,Human Resources,52,12,23.08,5.06,4236.0,802602.0
+4,Sales,Sales Executive,326,57,17.48,24.05,6924.0,7683714.0
+5,Research & Development,Research Scientist,292,47,16.1,19.83,3240.0,2352276.0
+6,Research & Development,Manufacturing Director,145,10,6.9,4.22,7295.0,1325790.0
+7,Research & Development,Healthcare Representative,131,9,6.87,3.8,7529.0,1384812.0
+8,Research & Development,Manager,54,3,5.56,1.27,17130.0,815724.0
+9,Sales,Manager,37,2,5.41,0.84,16987.0,696042.0
+10,Research & Development,Research Director,80,2,2.5,0.84,16034.0,698238.0
+11,Human Resources,Manager,11,0,0.0,0.0,18089.0,0.0

@@ -1,0 +1,109 @@
+{
+  "data_quality": {
+    "n_rows": 1470,
+    "n_columns": 35,
+    "missing_values_total": 0,
+    "duplicate_rows": 0,
+    "duplicate_employee_ids": 0,
+    "constant_columns": [
+      "EmployeeCount",
+      "Over18",
+      "StandardHours"
+    ],
+    "target_distribution": {
+      "No": 1233,
+      "Yes": 237
+    },
+    "attrition_rate": 0.1612,
+    "iqr_outlier_counts": {
+      "MonthlyIncome": 114,
+      "NumCompaniesWorked": 52,
+      "StockOptionLevel": 85,
+      "TotalWorkingYears": 63,
+      "TrainingTimesLastYear": 238,
+      "YearsAtCompany": 104,
+      "YearsInCurrentRole": 21,
+      "YearsSinceLastPromotion": 107,
+      "YearsWithCurrManager": 14
+    },
+    "logical_inconsistencies": {
+      "years_at_company_gt_total_working": 0,
+      "years_in_role_gt_years_at_company": 0,
+      "years_with_mgr_gt_years_at_company": 0,
+      "years_since_promo_gt_years_at_company": 0
+    },
+    "sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659"
+  },
+  "kpis": {
+    "total_employees": 1470.0,
+    "active_employees": 1233.0,
+    "total_leavers": 237.0,
+    "attrition_rate_pct": 16.12,
+    "avg_monthly_income": 6502.93,
+    "avg_tenure_years": 7.01,
+    "avg_engagement_score": 2.74,
+    "historical_replacement_cost_usd": 20421738.0
+  },
+  "active_risk_tier_counts": {
+    "Low": 561,
+    "Moderate": 536,
+    "High": 127,
+    "Critical": 9
+  },
+  "risk_tier_validation": [
+    {
+      "RiskTier": "Low",
+      "Total_Headcount": 594,
+      "Leavers": 33,
+      "Observed_Attrition_Rate": 0.05555555555555555
+    },
+    {
+      "RiskTier": "Moderate",
+      "Total_Headcount": 608,
+      "Leavers": 72,
+      "Observed_Attrition_Rate": 0.11842105263157894
+    },
+    {
+      "RiskTier": "High",
+      "Total_Headcount": 230,
+      "Leavers": 103,
+      "Observed_Attrition_Rate": 0.44782608695652176
+    },
+    {
+      "RiskTier": "Critical",
+      "Total_Headcount": 38,
+      "Leavers": 29,
+      "Observed_Attrition_Rate": 0.7631578947368421
+    }
+  ],
+  "sql_queries_executed": [
+    "01_executive_kpis",
+    "02_department_summary",
+    "03_job_role_ranking",
+    "04_overtime_travel_matrix",
+    "05_income_quartile_analysis",
+    "06_tenure_cohort_retention",
+    "07_pay_equity_vs_role_median",
+    "08_satisfaction_wlb_impact",
+    "09_gender_parity_audit",
+    "10_high_risk_segments",
+    "11_active_high_risk_priority",
+    "12_cost_pareto_by_role"
+  ],
+  "bi_assets": [
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\bi\\dim_department_role.csv",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\bi\\dim_employees.csv",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\bi\\fact_attrition.csv",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\bi\\agg_survival_curves.csv",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\bi\\powerbi_dax_measures.dax",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\bi\\tableau_blueprint.md"
+  ],
+  "figures": [
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\01_eda_overview.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\02_survival_curves.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\03_statistical_drivers.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\04_correlation_heatmap.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\05_compensation_equity.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\06_tenure_and_risk_scorecard.png"
+  ]
+}

@@ -1,0 +1,10 @@
+job_role,leavers,replacement_cost_usd,pct_of_total_cost,cumulative_cost_pct
+Sales Executive,57,7683714.0,37.63,37.63
+Laboratory Technician,62,3257892.0,15.95,53.58
+Research Scientist,47,2352276.0,11.52,65.1
+Manager,5,1511766.0,7.4,72.5
+Sales Representative,33,1404648.0,6.88,79.38
+Healthcare Representative,9,1384812.0,6.78,86.16
+Manufacturing Director,10,1325790.0,6.49,92.65
+Human Resources,12,802602.0,3.93,96.58
+Research Director,2,698238.0,3.42,100.0

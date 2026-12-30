@@ -1,0 +1,13 @@
+overtime,marital_status,income_band,headcount,leavers,attrition_rate_pct,lift_vs_baseline
+Yes,Single,<$3k,44,31,70.45,4.37
+Yes,Divorced,<$3k,25,12,48.0,2.98
+Yes,Married,<$3k,45,21,46.67,2.89
+Yes,Single,$3k-$6k,42,18,42.86,2.66
+Yes,Single,$6k-$10k,26,10,38.46,2.39
+No,Single,<$3k,101,29,28.71,1.78
+Yes,Married,$3k-$6k,63,12,19.05,1.18
+No,Single,$3k-$6k,125,19,15.2,0.94
+Yes,Married,$6k-$10k,37,5,13.51,0.84
+Yes,Married,$10k+,41,5,12.2,0.76
+No,Married,<$3k,123,14,11.38,0.71
+Yes,Divorced,$3k-$6k,36,4,11.11,0.69

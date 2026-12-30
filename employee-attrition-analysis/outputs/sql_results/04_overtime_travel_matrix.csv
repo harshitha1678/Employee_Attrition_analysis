@@ -1,0 +1,7 @@
+business_travel,overtime,headcount,leavers,attrition_rate_pct,avg_wlb,avg_job_sat
+Travel_Frequently,Yes,86,36,41.86,2.8,2.9
+Travel_Rarely,Yes,295,84,28.47,2.69,2.73
+Non-Travel,Yes,35,7,20.0,2.86,2.8
+Travel_Frequently,No,191,33,17.28,2.76,2.74
+Travel_Rarely,No,748,72,9.63,2.78,2.69
+Non-Travel,No,115,5,4.35,2.75,2.79

@@ -1,0 +1,6 @@
+pay_position,headcount,leavers,attrition_rate_pct,avg_monthly_income
+1. Severely Below (<-20%),308,57,18.51,4076.0
+2. Moderately Below (-20% to -5%),319,65,20.38,4937.0
+3. Near Median (-5% to +5%),196,21,10.71,7798.0
+4. Moderately Above (+5% to +20%),211,30,14.22,9454.0
+5. Well Above (>+20%),436,64,14.68,7353.0

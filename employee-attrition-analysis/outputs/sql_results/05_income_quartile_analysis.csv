@@ -1,0 +1,5 @@
+income_quartile,quartile_label,headcount,min_income,max_income,leavers,attrition_rate_pct
+1,Q1 - Lowest 25%,368,1009,2911,108,29.35
+2,Q2 - Lower-Mid 25%,368,2911,4930,52,14.13
+3,Q3 - Upper-Mid 25%,367,4936,8380,39,10.63
+4,Q4 - Highest 25%,367,8381,19999,38,10.35

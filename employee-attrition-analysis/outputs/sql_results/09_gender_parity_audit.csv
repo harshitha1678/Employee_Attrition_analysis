@@ -1,0 +1,7 @@
+department,gender,headcount,avg_monthly_income,avg_job_level,avg_salary_hike_pct,attrition_rate_pct
+Human Resources,Female,20,7264.0,2.15,14.6,30.0
+Human Resources,Male,43,6371.0,1.98,14.84,13.95
+Research & Development,Female,379,6514.0,2.05,15.18,11.35
+Research & Development,Male,582,6130.0,1.93,15.36,15.46
+Sales,Female,189,6972.0,2.25,15.29,20.11
+Sales,Male,257,6950.0,2.26,14.96,21.01

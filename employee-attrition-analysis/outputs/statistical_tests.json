@@ -1,0 +1,868 @@
+{
+  "numeric_tests": [
+    {
+      "Feature": "TotalWorkingYears",
+      "Mean_Stay": 11.863,
+      "Mean_Leave": 8.245,
+      "Median_Stay": 10.0,
+      "Median_Leave": 7.0,
+      "Cohens_d": -0.4843,
+      "Rank_Biserial_r": -0.3117,
+      "Point_Biserial_r": -0.1711,
+      "MWU_p_value": 2.399569364798952e-14,
+      "Welch_p_value": 1.159816752806911e-11,
+      "PB_p_value": 4.061878111266807e-11,
+      "MWU_q_value_FDR": 3.6885386466110916e-13,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "MonthlyIncome",
+      "Mean_Stay": 6832.74,
+      "Mean_Leave": 4787.093,
+      "Median_Stay": 5204.0,
+      "Median_Leave": 3202.0,
+      "Cohens_d": -0.4791,
+      "Rank_Biserial_r": -0.3113,
+      "Point_Biserial_r": -0.1598,
+      "MWU_p_value": 2.950830917288873e-14,
+      "Welch_p_value": 4.433588628286071e-13,
+      "PB_p_value": 7.147363985353575e-10,
+      "MWU_q_value_FDR": 3.6885386466110916e-13,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "YearsAtCompany",
+      "Mean_Stay": 7.369,
+      "Mean_Leave": 5.131,
+      "Median_Stay": 6.0,
+      "Median_Leave": 3.0,
+      "Cohens_d": -0.3716,
+      "Rank_Biserial_r": -0.2979,
+      "Point_Biserial_r": -0.1344,
+      "MWU_p_value": 2.916191369956416e-13,
+      "Welch_p_value": 2.2859051752725147e-07,
+      "PB_p_value": 2.318871610386253e-07,
+      "MWU_q_value_FDR": 1.8481171469856993e-12,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "JobLevel",
+      "Mean_Stay": 2.146,
+      "Mean_Leave": 1.637,
+      "Median_Stay": 2.0,
+      "Median_Leave": 1.0,
+      "Cohens_d": -0.4926,
+      "Rank_Biserial_r": -0.2832,
+      "Point_Biserial_r": -0.1691,
+      "MWU_p_value": 2.9569874351771187e-13,
+      "Welch_p_value": 9.844802935642956e-13,
+      "PB_p_value": 6.795384780015225e-11,
+      "MWU_q_value_FDR": 1.8481171469856993e-12,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "EngagementScore",
+      "Mean_Stay": 2.775,
+      "Mean_Leave": 2.527,
+      "Median_Stay": 2.75,
+      "Median_Leave": 2.5,
+      "Cohens_d": -0.5311,
+      "Rank_Biserial_r": -0.283,
+      "Point_Biserial_r": -0.1993,
+      "MWU_p_value": 2.5466472480861738e-12,
+      "Welch_p_value": 4.008063027381911e-12,
+      "PB_p_value": 1.2456340152640383e-14,
+      "MWU_q_value_FDR": 1.2733236240430869e-11,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "YearsInCurrentRole",
+      "Mean_Stay": 4.484,
+      "Mean_Leave": 2.903,
+      "Median_Stay": 3.0,
+      "Median_Leave": 2.0,
+      "Cohens_d": -0.4623,
+      "Rank_Biserial_r": -0.2799,
+      "Point_Biserial_r": -0.1605,
+      "MWU_p_value": 4.429559530312778e-12,
+      "Welch_p_value": 3.1873903722051294e-11,
+      "PB_p_value": 6.003185843641431e-10,
+      "MWU_q_value_FDR": 1.8456498042969908e-11,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "YearsWithCurrManager",
+      "Mean_Stay": 4.367,
+      "Mean_Leave": 2.852,
+      "Median_Stay": 3.0,
+      "Median_Leave": 2.0,
+      "Cohens_d": -0.4487,
+      "Rank_Biserial_r": -0.272,
+      "Point_Biserial_r": -0.1562,
+      "MWU_p_value": 1.8067542583144407e-11,
+      "Welch_p_value": 1.1850219000030649e-10,
+      "PB_p_value": 1.7369867845242906e-09,
+      "MWU_q_value_FDR": 6.452693779694431e-11,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "Age",
+      "Mean_Stay": 37.561,
+      "Mean_Leave": 33.608,
+      "Median_Stay": 36.0,
+      "Median_Leave": 32.0,
+      "Cohens_d": -0.4252,
+      "Rank_Biserial_r": -0.2686,
+      "Point_Biserial_r": -0.1592,
+      "MWU_p_value": 5.304342075341702e-11,
+      "Welch_p_value": 1.3797600649439775e-08,
+      "PB_p_value": 8.356308021103059e-10,
+      "MWU_q_value_FDR": 1.4734283542615838e-10,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "StockOptionLevel",
+      "Mean_Stay": 0.845,
+      "Mean_Leave": 0.527,
+      "Median_Stay": 1.0,
+      "Median_Leave": 0.0,
+      "Cohens_d": -0.3741,
+      "Rank_Biserial_r": -0.2498,
+      "Point_Biserial_r": -0.1371,
+      "MWU_p_value": 4.013375081983301e-11,
+      "Welch_p_value": 2.811541457772157e-07,
+      "PB_p_value": 1.301014966001992e-07,
+      "MWU_q_value_FDR": 1.2541797131197814e-10,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "JobInvolvement",
+      "Mean_Stay": 2.77,
+      "Mean_Leave": 2.519,
+      "Median_Stay": 3.0,
+      "Median_Leave": 3.0,
+      "Cohens_d": -0.3427,
+      "Rank_Biserial_r": -0.1653,
+      "Point_Biserial_r": -0.13,
+      "MWU_p_value": 4.651927394730667e-06,
+      "Welch_p_value": 4.681194598626319e-06,
+      "PB_p_value": 5.677065356745352e-07,
+      "MWU_q_value_FDR": 1.1629818486826668e-05,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "JobSatisfaction",
+      "Mean_Stay": 2.779,
+      "Mean_Leave": 2.468,
+      "Median_Stay": 3.0,
+      "Median_Leave": 3.0,
+      "Cohens_d": -0.2806,
+      "Rank_Biserial_r": -0.1557,
+      "Point_Biserial_r": -0.1035,
+      "MWU_p_value": 7.95791784089101e-05,
+      "Welch_p_value": 0.0001052049107397441,
+      "PB_p_value": 7.043066741731247e-05,
+      "MWU_q_value_FDR": 0.00018086176911115932,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "EnvironmentSatisfaction",
+      "Mean_Stay": 2.771,
+      "Mean_Leave": 2.464,
+      "Median_Stay": 3.0,
+      "Median_Leave": 3.0,
+      "Cohens_d": -0.2739,
+      "Rank_Biserial_r": -0.1459,
+      "Point_Biserial_r": -0.1034,
+      "MWU_p_value": 0.00021730490274301747,
+      "Welch_p_value": 0.00020920533458833923,
+      "PB_p_value": 7.17233854936881e-05,
+      "MWU_q_value_FDR": 0.00045271854738128636,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "DistanceFromHome",
+      "Mean_Stay": 8.916,
+      "Mean_Leave": 10.633,
+      "Median_Stay": 7.0,
+      "Median_Leave": 9.0,
+      "Cohens_d": 0.2085,
+      "Rank_Biserial_r": 0.124,
+      "Point_Biserial_r": 0.0779,
+      "MWU_p_value": 0.0023870470273627984,
+      "Welch_p_value": 0.004136511971511406,
+      "PB_p_value": 0.0027930600802134977,
+      "MWU_q_value_FDR": 0.004590475052620766,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "PayGapVsRoleMedianPct",
+      "Mean_Stay": 11.281,
+      "Mean_Leave": 5.921,
+      "Median_Stay": 0.7,
+      "Median_Leave": -6.7,
+      "Cohens_d": -0.1323,
+      "Rank_Biserial_r": -0.0947,
+      "Point_Biserial_r": -0.0495,
+      "MWU_p_value": 0.020773359217785007,
+      "Welch_p_value": 0.0674781970984958,
+      "PB_p_value": 0.057854904865445526,
+      "MWU_q_value_FDR": 0.03709528431747323,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "DailyRate",
+      "Mean_Stay": 812.504,
+      "Mean_Leave": 750.363,
+      "Median_Stay": 817.0,
+      "Median_Leave": 699.0,
+      "Cohens_d": -0.1544,
+      "Rank_Biserial_r": -0.0894,
+      "Point_Biserial_r": -0.0567,
+      "MWU_p_value": 0.029004575546528265,
+      "Welch_p_value": 0.03003953821029318,
+      "PB_p_value": 0.029858160660264983,
+      "MWU_q_value_FDR": 0.04834095924421378,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "YearsSinceLastPromotion",
+      "Mean_Stay": 2.234,
+      "Mean_Leave": 1.945,
+      "Median_Stay": 1.0,
+      "Median_Leave": 1.0,
+      "Cohens_d": -0.0906,
+      "Rank_Biserial_r": -0.0803,
+      "Point_Biserial_r": -0.033,
+      "MWU_p_value": 0.0411791057847264,
+      "Welch_p_value": 0.198651282769063,
+      "PB_p_value": 0.2057899591624963,
+      "MWU_q_value_FDR": 0.06434235278863501,
+      "Significant_FDR_05": false
+    },
+    {
+      "Feature": "TrainingTimesLastYear",
+      "Mean_Stay": 2.833,
+      "Mean_Leave": 2.624,
+      "Median_Stay": 3.0,
+      "Median_Leave": 2.0,
+      "Cohens_d": -0.1636,
+      "Rank_Biserial_r": -0.0775,
+      "Point_Biserial_r": -0.0595,
+      "MWU_p_value": 0.0472957073041035,
+      "Welch_p_value": 0.02036379212698693,
+      "PB_p_value": 0.02257849973720183,
+      "MWU_q_value_FDR": 0.06568848236681041,
+      "Significant_FDR_05": false
+    },
+    {
+      "Feature": "WorkLifeBalance",
+      "Mean_Stay": 2.781,
+      "Mean_Leave": 2.658,
+      "Median_Stay": 3.0,
+      "Median_Leave": 3.0,
+      "Cohens_d": -0.1632,
+      "Rank_Biserial_r": -0.0712,
+      "Point_Biserial_r": -0.0639,
+      "MWU_p_value": 0.04647299591978786,
+      "Welch_p_value": 0.030465673913461576,
+      "PB_p_value": 0.014211054989021284,
+      "MWU_q_value_FDR": 0.06568848236681041,
+      "Significant_FDR_05": false
+    },
+    {
+      "Feature": "RelationshipSatisfaction",
+      "Mean_Stay": 2.734,
+      "Mean_Leave": 2.599,
+      "Median_Stay": 3.0,
+      "Median_Leave": 3.0,
+      "Cohens_d": -0.1227,
+      "Rank_Biserial_r": -0.0646,
+      "Point_Biserial_r": -0.0459,
+      "MWU_p_value": 0.10202516234001409,
+      "Welch_p_value": 0.08972776285639437,
+      "PB_p_value": 0.078713630484659,
+      "MWU_q_value_FDR": 0.13424363465791328,
+      "Significant_FDR_05": false
+    },
+    {
+      "Feature": "NumCompaniesWorked",
+      "Mean_Stay": 2.646,
+      "Mean_Leave": 2.941,
+      "Median_Stay": 2.0,
+      "Median_Leave": 1.0,
+      "Cohens_d": 0.1148,
+      "Rank_Biserial_r": 0.0467,
+      "Point_Biserial_r": 0.0435,
+      "MWU_p_value": 0.24236505088116522,
+      "Welch_p_value": 0.11633402601697647,
+      "PB_p_value": 0.0955252620565196,
+      "MWU_q_value_FDR": 0.291465421939202,
+      "Significant_FDR_05": false
+    },
+    {
+      "Feature": "Education",
+      "Mean_Stay": 2.927,
+      "Mean_Leave": 2.84,
+      "Median_Stay": 3.0,
+      "Median_Leave": 3.0,
+      "Cohens_d": -0.0858,
+      "Rank_Biserial_r": -0.0455,
+      "Point_Biserial_r": -0.0314,
+      "MWU_p_value": 0.24483095442892966,
+      "Welch_p_value": 0.22417128841924913,
+      "PB_p_value": 0.2293152033223033,
+      "MWU_q_value_FDR": 0.291465421939202,
+      "Significant_FDR_05": false
+    },
+    {
+      "Feature": "PercentSalaryHike",
+      "Mean_Stay": 15.231,
+      "Mean_Leave": 15.097,
+      "Median_Stay": 14.0,
+      "Median_Leave": 14.0,
+      "Cohens_d": -0.0362,
+      "Rank_Biserial_r": -0.0368,
+      "Point_Biserial_r": -0.0135,
+      "MWU_p_value": 0.36551461755468617,
+      "Welch_p_value": 0.6144300580581377,
+      "PB_p_value": 0.6056128238893722,
+      "MWU_q_value_FDR": 0.415357519948507,
+      "Significant_FDR_05": false
+    },
+    {
+      "Feature": "MonthlyRate",
+      "Mean_Stay": 14265.779,
+      "Mean_Leave": 14559.308,
+      "Median_Stay": 14120.0,
+      "Median_Leave": 14618.0,
+      "Cohens_d": 0.041,
+      "Rank_Biserial_r": 0.024,
+      "Point_Biserial_r": 0.0152,
+      "MWU_p_value": 0.5587480971526364,
+      "Welch_p_value": 0.565343828002034,
+      "PB_p_value": 0.561123598224302,
+      "MWU_q_value_FDR": 0.6073348882093874,
+      "Significant_FDR_05": false
+    },
+    {
+      "Feature": "HourlyRate",
+      "Mean_Stay": 65.952,
+      "Mean_Leave": 65.574,
+      "Median_Stay": 66.0,
+      "Median_Leave": 66.0,
+      "Cohens_d": -0.0187,
+      "Rank_Biserial_r": -0.0105,
+      "Point_Biserial_r": -0.0068,
+      "MWU_p_value": 0.7976302912394753,
+      "Welch_p_value": 0.7913500922193029,
+      "PB_p_value": 0.7931347689944291,
+      "MWU_q_value_FDR": 0.8308648867077868,
+      "Significant_FDR_05": false
+    },
+    {
+      "Feature": "PerformanceRating",
+      "Mean_Stay": 3.153,
+      "Mean_Leave": 3.156,
+      "Median_Stay": 3.0,
+      "Median_Leave": 3.0,
+      "Cohens_d": 0.0078,
+      "Rank_Biserial_r": 0.0028,
+      "Point_Biserial_r": 0.0029,
+      "MWU_p_value": 0.9119454298415578,
+      "Welch_p_value": 0.9124807769227246,
+      "PB_p_value": 0.9118840421068927,
+      "MWU_q_value_FDR": 0.9119454298415577,
+      "Significant_FDR_05": false
+    }
+  ],
+  "categorical_tests": [
+    {
+      "Feature": "OverTime",
+      "Chi2": 87.564,
+      "DOF": 1,
+      "Cramers_V": 0.2441,
+      "p_value": 8.158423721538322e-21,
+      "Highest_Risk_Category": "Yes",
+      "Highest_Risk_Rate": 0.3053,
+      "Lowest_Risk_Category": "No",
+      "Lowest_Risk_Rate": 0.1044,
+      "Risk_Spread": 0.2009,
+      "q_value_FDR": 9.790108465845987e-20,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "JobRole",
+      "Chi2": 86.19,
+      "DOF": 8,
+      "Cramers_V": 0.2421,
+      "p_value": 2.7524816380506567e-15,
+      "Highest_Risk_Category": "Sales Representative",
+      "Highest_Risk_Rate": 0.3976,
+      "Lowest_Risk_Category": "Research Director",
+      "Lowest_Risk_Rate": 0.025,
+      "Risk_Spread": 0.3726,
+      "q_value_FDR": 1.1009926552202625e-14,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "TenureBand",
+      "Chi2": 75.536,
+      "DOF": 4,
+      "Cramers_V": 0.2267,
+      "p_value": 1.5345356321171635e-15,
+      "Highest_Risk_Category": "0-1 yrs",
+      "Highest_Risk_Rate": 0.3488,
+      "Lowest_Risk_Category": "11+ yrs",
+      "Lowest_Risk_Rate": 0.0813,
+      "Risk_Spread": 0.2675,
+      "q_value_FDR": 9.20721379270298e-15,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "IncomeBand",
+      "Chi2": 64.287,
+      "DOF": 3,
+      "Cramers_V": 0.2091,
+      "p_value": 7.125326261051527e-14,
+      "Highest_Risk_Category": "<$3k",
+      "Highest_Risk_Rate": 0.2861,
+      "Lowest_Risk_Category": "$10k+",
+      "Lowest_Risk_Rate": 0.089,
+      "Risk_Spread": 0.1971,
+      "q_value_FDR": 2.137597878315458e-13,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "AgeGroup",
+      "Chi2": 46.561,
+      "DOF": 3,
+      "Cramers_V": 0.178,
+      "p_value": 4.3094182077647615e-10,
+      "Highest_Risk_Category": "18-29",
+      "Highest_Risk_Rate": 0.2791,
+      "Lowest_Risk_Category": "40-49",
+      "Lowest_Risk_Rate": 0.0974,
+      "Risk_Spread": 0.1817,
+      "q_value_FDR": 8.618836415529523e-10,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "MaritalStatus",
+      "Chi2": 46.164,
+      "DOF": 2,
+      "Cramers_V": 0.1772,
+      "p_value": 9.455511060340833e-11,
+      "Highest_Risk_Category": "Single",
+      "Highest_Risk_Rate": 0.2553,
+      "Lowest_Risk_Category": "Divorced",
+      "Lowest_Risk_Rate": 0.1009,
+      "Risk_Spread": 0.1544,
+      "q_value_FDR": 2.2693226544818e-10,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "BusinessTravel",
+      "Chi2": 24.182,
+      "DOF": 2,
+      "Cramers_V": 0.1283,
+      "p_value": 5.608614476449931e-06,
+      "Highest_Risk_Category": "Travel_Frequently",
+      "Highest_Risk_Rate": 0.2491,
+      "Lowest_Risk_Category": "Non-Travel",
+      "Lowest_Risk_Rate": 0.08,
+      "Risk_Spread": 0.1691,
+      "q_value_FDR": 9.614767673914166e-06,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "EducationField",
+      "Chi2": 16.025,
+      "DOF": 5,
+      "Cramers_V": 0.1044,
+      "p_value": 0.006773980139025213,
+      "Highest_Risk_Category": "Human Resources",
+      "Highest_Risk_Rate": 0.2593,
+      "Lowest_Risk_Category": "Other",
+      "Lowest_Risk_Rate": 0.1341,
+      "Risk_Spread": 0.1251,
+      "q_value_FDR": 0.009031973518700283,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "CommuteBand",
+      "Chi2": 11.378,
+      "DOF": 3,
+      "Cramers_V": 0.088,
+      "p_value": 0.009845825207405337,
+      "Highest_Risk_Category": "Very Far (21+ mi)",
+      "Highest_Risk_Rate": 0.2206,
+      "Lowest_Risk_Category": "Near (1-5 mi)",
+      "Lowest_Risk_Rate": 0.1377,
+      "Risk_Spread": 0.0829,
+      "q_value_FDR": 0.011814990248886404,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "Department",
+      "Chi2": 10.796,
+      "DOF": 2,
+      "Cramers_V": 0.0857,
+      "p_value": 0.004525606574479634,
+      "Highest_Risk_Category": "Sales",
+      "Highest_Risk_Rate": 0.2063,
+      "Lowest_Risk_Category": "Research & Development",
+      "Lowest_Risk_Rate": 0.1384,
+      "Risk_Spread": 0.0679,
+      "q_value_FDR": 0.006788409861719451,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "PromotionGapBand",
+      "Chi2": 8.339,
+      "DOF": 3,
+      "Cramers_V": 0.0753,
+      "p_value": 0.03950246860747381,
+      "Highest_Risk_Category": "0 yrs (Recent)",
+      "Highest_Risk_Rate": 0.1893,
+      "Lowest_Risk_Category": "3-5 yrs",
+      "Lowest_Risk_Rate": 0.1013,
+      "Risk_Spread": 0.0881,
+      "q_value_FDR": 0.04309360211724416,
+      "Significant_FDR_05": true
+    },
+    {
+      "Feature": "Gender",
+      "Chi2": 1.117,
+      "DOF": 1,
+      "Cramers_V": 0.0276,
+      "p_value": 0.29057244902890855,
+      "Highest_Risk_Category": "Male",
+      "Highest_Risk_Rate": 0.1701,
+      "Lowest_Risk_Category": "Female",
+      "Lowest_Risk_Rate": 0.148,
+      "Risk_Spread": 0.0221,
+      "q_value_FDR": 0.29057244902890855,
+      "Significant_FDR_05": false
+    }
+  ],
+  "vif": [
+    {
+      "Feature": "JobLevel",
+      "VIF": 11.21,
+      "R2_with_others": 0.911
+    },
+    {
+      "Feature": "MonthlyIncome",
+      "VIF": 10.8,
+      "R2_with_others": 0.907
+    },
+    {
+      "Feature": "TotalWorkingYears",
+      "VIF": 4.77,
+      "R2_with_others": 0.79
+    },
+    {
+      "Feature": "YearsAtCompany",
+      "VIF": 4.59,
+      "R2_with_others": 0.782
+    },
+    {
+      "Feature": "YearsWithCurrManager",
+      "VIF": 2.77,
+      "R2_with_others": 0.64
+    },
+    {
+      "Feature": "YearsInCurrentRole",
+      "VIF": 2.72,
+      "R2_with_others": 0.632
+    },
+    {
+      "Feature": "PercentSalaryHike",
+      "VIF": 2.52,
+      "R2_with_others": 0.603
+    },
+    {
+      "Feature": "PerformanceRating",
+      "VIF": 2.51,
+      "R2_with_others": 0.602
+    },
+    {
+      "Feature": "Age",
+      "VIF": 2.04,
+      "R2_with_others": 0.511
+    },
+    {
+      "Feature": "YearsSinceLastPromotion",
+      "VIF": 1.67,
+      "R2_with_others": 0.403
+    },
+    {
+      "Feature": "NumCompaniesWorked",
+      "VIF": 1.26,
+      "R2_with_others": 0.205
+    },
+    {
+      "Feature": "Education",
+      "VIF": 1.06,
+      "R2_with_others": 0.056
+    },
+    {
+      "Feature": "HourlyRate",
+      "VIF": 1.02,
+      "R2_with_others": 0.018
+    },
+    {
+      "Feature": "DailyRate",
+      "VIF": 1.02,
+      "R2_with_others": 0.018
+    },
+    {
+      "Feature": "DistanceFromHome",
+      "VIF": 1.02,
+      "R2_with_others": 0.015
+    },
+    {
+      "Feature": "RelationshipSatisfaction",
+      "VIF": 1.02,
+      "R2_with_others": 0.016
+    },
+    {
+      "Feature": "StockOptionLevel",
+      "VIF": 1.02,
+      "R2_with_others": 0.017
+    },
+    {
+      "Feature": "JobInvolvement",
+      "VIF": 1.02,
+      "R2_with_others": 0.016
+    },
+    {
+      "Feature": "MonthlyRate",
+      "VIF": 1.01,
+      "R2_with_others": 0.012
+    },
+    {
+      "Feature": "TrainingTimesLastYear",
+      "VIF": 1.01,
+      "R2_with_others": 0.01
+    },
+    {
+      "Feature": "EnvironmentSatisfaction",
+      "VIF": 1.01,
+      "R2_with_others": 0.01
+    },
+    {
+      "Feature": "JobSatisfaction",
+      "VIF": 1.01,
+      "R2_with_others": 0.014
+    },
+    {
+      "Feature": "WorkLifeBalance",
+      "VIF": 1.01,
+      "R2_with_others": 0.015
+    }
+  ],
+  "high_risk_segments": [
+    {
+      "Segment": "OverTime=Yes & IncomeBand=<$3k",
+      "Dimensions": "OverTime x IncomeBand",
+      "Headcount": 114,
+      "AttritionCount": 64,
+      "AttritionRate": 0.5614,
+      "LiftVsBaseline": 3.48
+    },
+    {
+      "Segment": "JobRole=Laboratory Technician & OverTime=Yes",
+      "Dimensions": "JobRole x OverTime",
+      "Headcount": 62,
+      "AttritionCount": 31,
+      "AttritionRate": 0.5,
+      "LiftVsBaseline": 3.1
+    },
+    {
+      "Segment": "OverTime=Yes & MaritalStatus=Single",
+      "Dimensions": "OverTime x MaritalStatus",
+      "Headcount": 131,
+      "AttritionCount": 65,
+      "AttritionRate": 0.4962,
+      "LiftVsBaseline": 3.08
+    },
+    {
+      "Segment": "StockOptionLevel=0 & OverTime=Yes",
+      "Dimensions": "StockOptionLevel x OverTime",
+      "Headcount": 182,
+      "AttritionCount": 82,
+      "AttritionRate": 0.4505,
+      "LiftVsBaseline": 2.79
+    },
+    {
+      "Segment": "BusinessTravel=Travel_Frequently & OverTime=Yes",
+      "Dimensions": "BusinessTravel x OverTime",
+      "Headcount": 86,
+      "AttritionCount": 36,
+      "AttritionRate": 0.4186,
+      "LiftVsBaseline": 2.6
+    },
+    {
+      "Segment": "Department=Sales & TenureBand=0-1 yrs",
+      "Dimensions": "Department x TenureBand",
+      "Headcount": 61,
+      "AttritionCount": 24,
+      "AttritionRate": 0.3934,
+      "LiftVsBaseline": 2.44
+    },
+    {
+      "Segment": "OverTime=Yes & JobSatisfaction=2",
+      "Dimensions": "OverTime x JobSatisfaction",
+      "Headcount": 69,
+      "AttritionCount": 26,
+      "AttritionRate": 0.3768,
+      "LiftVsBaseline": 2.34
+    },
+    {
+      "Segment": "OverTime=Yes & Department=Sales",
+      "Dimensions": "OverTime x Department",
+      "Headcount": 128,
+      "AttritionCount": 48,
+      "AttritionRate": 0.375,
+      "LiftVsBaseline": 2.33
+    },
+    {
+      "Segment": "OverTime=Yes & JobSatisfaction=1",
+      "Dimensions": "OverTime x JobSatisfaction",
+      "Headcount": 84,
+      "AttritionCount": 30,
+      "AttritionRate": 0.3571,
+      "LiftVsBaseline": 2.22
+    },
+    {
+      "Segment": "StockOptionLevel=3 & OverTime=Yes",
+      "Dimensions": "StockOptionLevel x OverTime",
+      "Headcount": 29,
+      "AttritionCount": 10,
+      "AttritionRate": 0.3448,
+      "LiftVsBaseline": 2.14
+    },
+    {
+      "Segment": "JobRole=Research Scientist & OverTime=Yes",
+      "Dimensions": "JobRole x OverTime",
+      "Headcount": 97,
+      "AttritionCount": 33,
+      "AttritionRate": 0.3402,
+      "LiftVsBaseline": 2.11
+    },
+    {
+      "Segment": "OverTime=Yes & JobSatisfaction=3",
+      "Dimensions": "OverTime x JobSatisfaction",
+      "Headcount": 121,
+      "AttritionCount": 41,
+      "AttritionRate": 0.3388,
+      "LiftVsBaseline": 2.1
+    },
+    {
+      "Segment": "OverTime=Yes & WorkLifeBalance=4",
+      "Dimensions": "OverTime x WorkLifeBalance",
+      "Headcount": 36,
+      "AttritionCount": 12,
+      "AttritionRate": 0.3333,
+      "LiftVsBaseline": 2.07
+    },
+    {
+      "Segment": "JobRole=Sales Executive & OverTime=Yes",
+      "Dimensions": "JobRole x OverTime",
+      "Headcount": 94,
+      "AttritionCount": 31,
+      "AttritionRate": 0.3298,
+      "LiftVsBaseline": 2.05
+    },
+    {
+      "Segment": "Department=Research & Development & TenureBand=0-1 yrs",
+      "Dimensions": "Department x TenureBand",
+      "Headcount": 149,
+      "AttritionCount": 47,
+      "AttritionRate": 0.3154,
+      "LiftVsBaseline": 1.96
+    },
+    {
+      "Segment": "OverTime=Yes & WorkLifeBalance=2",
+      "Dimensions": "OverTime x WorkLifeBalance",
+      "Headcount": 104,
+      "AttritionCount": 32,
+      "AttritionRate": 0.3077,
+      "LiftVsBaseline": 1.91
+    },
+    {
+      "Segment": "JobRole=Sales Representative & OverTime=No",
+      "Dimensions": "JobRole x OverTime",
+      "Headcount": 59,
+      "AttritionCount": 17,
+      "AttritionRate": 0.2881,
+      "LiftVsBaseline": 1.79
+    },
+    {
+      "Segment": "OverTime=Yes & WorkLifeBalance=3",
+      "Dimensions": "OverTime x WorkLifeBalance",
+      "Headcount": 254,
+      "AttritionCount": 73,
+      "AttritionRate": 0.2874,
+      "LiftVsBaseline": 1.78
+    },
+    {
+      "Segment": "Department=Sales & TenureBand=2-3 yrs",
+      "Dimensions": "Department x TenureBand",
+      "Headcount": 77,
+      "AttritionCount": 22,
+      "AttritionRate": 0.2857,
+      "LiftVsBaseline": 1.77
+    },
+    {
+      "Segment": "BusinessTravel=Travel_Rarely & OverTime=Yes",
+      "Dimensions": "BusinessTravel x OverTime",
+      "Headcount": 295,
+      "AttritionCount": 84,
+      "AttritionRate": 0.2847,
+      "LiftVsBaseline": 1.77
+    }
+  ],
+  "risk_tier_validation": [
+    {
+      "RiskTier": "Low",
+      "Total_Headcount": 594,
+      "Leavers": 33,
+      "Observed_Attrition_Rate": 0.05555555555555555
+    },
+    {
+      "RiskTier": "Moderate",
+      "Total_Headcount": 608,
+      "Leavers": 72,
+      "Observed_Attrition_Rate": 0.11842105263157894
+    },
+    {
+      "RiskTier": "High",
+      "Total_Headcount": 230,
+      "Leavers": 103,
+      "Observed_Attrition_Rate": 0.44782608695652176
+    },
+    {
+      "RiskTier": "Critical",
+      "Total_Headcount": 38,
+      "Leavers": 29,
+      "Observed_Attrition_Rate": 0.7631578947368421
+    }
+  ],
+  "active_risk_tier_counts": {
+    "Low": 561,
+    "Moderate": 536,
+    "High": 127,
+    "Critical": 9
+  },
+  "figures": [
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\01_eda_overview.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\02_survival_curves.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\03_statistical_drivers.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\04_correlation_heatmap.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\05_compensation_equity.png",
+    "C:\\Users\\karth\\.gemini\\antigravity\\scratch\\employee-attrition-analysis\\reports\\figures\\06_tenure_and_risk_scorecard.png"
+  ]
+}
